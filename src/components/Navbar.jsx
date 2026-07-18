@@ -8,6 +8,7 @@ const Navbar = (props) => {
       <Link to='/' className='hover:text-rose-700 flex border-2 border-b-green-400 p-1 rounded-2xl'>Home</Link>
       <Link to='/about' className='hover:text-rose-700 flex border-2 border-b-green-400 p-1 rounded-2xl'>About</Link>
       <Link to='/contact' className='hover:text-rose-700 flex border-2 border-b-green-400 p-1 rounded-2xl'>Contact</Link> 
+      <Link to='/courses' className='hover:text-rose-700 flex border-2 border-b-green-400 p-1 rounded-2xl'>Courses</Link> 
       <button className='hover:text-rose-700 flex border-2 border-b-green-400 p-1 rounded-2xl' onClick={() => { props.seTheme(!props.theme) }}> { props.theme ? <CiDark /> : <CiLight /> } </button>
     </div>
     </>
