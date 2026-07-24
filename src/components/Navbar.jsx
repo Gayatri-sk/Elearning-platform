@@ -12,7 +12,7 @@ const Navbar = (props) => {
       <button className='hover:text-rose-700 flex border-2 border-b-green-400 p-1 rounded-2xl' onClick={() => { props.seTheme(!props.theme) }}> { props.theme ? <CiDark /> : <CiLight /> } </button>
     </div>
     </>
-    
+  
   )
 }
 

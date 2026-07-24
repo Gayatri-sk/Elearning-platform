@@ -13,10 +13,10 @@ const App = () => {
     <>
     <Navbar theme={theme} seTheme={seTheme} />
     <Routes>
-      <Route path='/' element={<Home />}></Route>
-      <Route path='/about' element={<About />}></Route>
-      <Route path='/contact' element={<Contact />}></Route>
-      <Route path='/courses' element={<Courses />}></Route>
+      <Route path='/' element={<Home theme={theme} seTheme={seTheme} />}></Route>
+      <Route path='/about' element={<About theme={theme} seTheme={seTheme} />}></Route>
+      <Route path='/contact' element={<Contact theme={theme} seTheme={seTheme} />}></Route>
+      <Route path='/courses' element={<Courses theme={theme} seTheme={seTheme} />}></Route>
       <Route path='/courses/:id' element={<CourseDetail />}></Route>
     </Routes>
     <Footer theme={theme} seTheme={seTheme} />

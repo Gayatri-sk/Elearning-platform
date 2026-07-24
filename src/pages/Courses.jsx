@@ -4,7 +4,7 @@ import Card from '../components/Card'
 
   
 
-const Courses = () => {
+const Courses = (props) => {
     let [courses,setCourses] = useState([])
 
     const getData = async () => {
@@ -18,8 +18,8 @@ const Courses = () => {
 
   return (
     <>
-  
-     <div className='h-300 w-screen bg-gray-900 grid grid-rows-4 flex gap-2 items-center justify-center '>
+     <div className={`h-390 w-screen grid grid-rows-4 flex gap-4 items-center justify-center ${props.theme ? " bg-amber-50 text-black border-b-black " : " bg-gray-700 text-white border-amber-50 " }`} >
+        <h1 className='text-3xl font-bold flex justify-center'> Our<span className='text-blue-500'> Courses</span> </h1>
       {courses.map((courses) => (<Card
                     id= {courses.id}
                     tittle = {courses.title}
@@ -35,5 +35,5 @@ const Courses = () => {
    
   )
 }
-
 export default Courses
+
